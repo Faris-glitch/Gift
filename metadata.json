@@ -1,0 +1,6 @@
+{
+  "name": "A Bouquet for You",
+  "description": "A beautifully animated interactive bouquet, letter, and memory collage greeting card website for Jim from Zoey.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
